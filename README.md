@@ -18,3 +18,5 @@ By combining technical Excel proficiency with business relevance, this project h
 - `analysis/` → Excel files with pivot tables, formulas, and charts  
 - `dashboard/` → Final Excel dashboard showcasing KPIs and trends  
 - `docs/` → Documentation, assumptions, and project notes.
+
+- AUTHOR : SHWETA DWIVEDI
